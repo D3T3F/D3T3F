@@ -14,7 +14,8 @@
 <br/>
 
 <div align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500"/>
+  <img src="https://github-terminal-readme.nexflare.com.br/api/stats/d3t3f?theme=tokyonight"/>
+  <!-- <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="500"/> -->
 </div>
 
 ---
