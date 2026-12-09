@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/david-teixeira-ferraz-45a974253/" target="_blank">
+  <a href="https://www.linkedin.com/in/david-ferraz-dev/" target="_blank">
     <img src="linkedin_icon.png" width="40"/>
     <img src="linkedintxt.png" width="100"/>
   </a>
