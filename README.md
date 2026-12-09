@@ -22,18 +22,20 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **Brazilian Fullstack Developer** with professional experience building **scalable web applications**, **REST APIs**, and **modern user interfaces**.
+I'm a **Brazilian Fullstack Developer** with a **B.Sc. in Computer Science**, building **scalable web and mobile applications**, **REST APIs**, and **modern user interfaces**.
 
-I currently work with **enterprise systems in the insurance sector**, focusing on:
-- clean and maintainable code  
-- performance and scalability  
-- end-to-end integration between frontend and backend  
+I currently work at **Evertec** (formerly Dimensa / Agger) on **mission-critical enterprise systems for the insurance sector**. Highlights:
+- integrated an insurer's **premium-calculation API** and worked directly with the insurer's team on product decisions, focused on what works best for insurance brokers
+- delivered features end to end, from **React / Next.js** interfaces to **ASP.NET** REST APIs and integrations with external services
+- planned and delivered a **C# and .NET workshop** to level up my team
 
-I also actively use **AI tools and agents** to speed up development, refactoring, testing, and requirement analysis, improving productivity and delivery quality.
+I care about **clean and maintainable code**, **performance and scalability**, and **end-to-end integration** between frontend and backend. I also actively use **AI tools and agents** to speed up development, refactoring, testing, and technical analysis, improving productivity and delivery quality.
+
+For my thesis, I built **LZT**, a data compressor and decompressor written from scratch in **C17** (LZ4-style, with parallel block processing), and benchmarked it against LZ4, Zstandard, Gzip, ZIP, and 7z.
 
 **Education**
 - 🎓 Technical Degree in Systems Development — **Cotil / Unicamp**
-- 🎓 B.Sc. in Computer Science (in progress) — **EEP – Escola de Engenharia de Piracicaba**
+- 🎓 B.Sc. in Computer Science (completed) — **EEP – Escola de Engenharia de Piracicaba**
 
 ---
 
@@ -84,10 +86,11 @@ I also actively use **AI tools and agents** to speed up development, refactoring
 
 ## 🚀 What I’m Working With
 
-- Fullstack applications using **React / Next.js + ASP.NET / Node.js**
-- REST APIs and integrations with external services
+- Fullstack applications using **React / Next.js + ASP.NET / Node.js**, and mobile apps with **React Native**
+- Integrations with external APIs in the insurance domain, such as premium calculation for brokers
 - Enterprise systems and legacy code modernization
 - Automation, PDF generation, and data processing
+- Systems programming in **C**: a parallel LZ4-style compressor (**LZT**) and its benchmark suite in **Python**
 - AI-assisted development (code refactoring, tests, analysis)
 
 ---
